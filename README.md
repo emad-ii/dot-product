@@ -115,3 +115,7 @@ Which hypotheses force the Gaussian law? When do the two pulses exclude a higher
 **Emad Mostaque · 26 November 2026**
 
 **Acknowledgments.** This work used the Logos AI system, incorporating several frontier models. The Lean formalisation used GPT 6.2 Astra and Gemini Neon.
+
+## Lean assumptions and checked scope
+
+The [verification record](verification/README.md) separates the expanded 218-declaration audit from the default CI query of the Table 1 theorem. The audited proofs report only standard Lean axioms (`propext`, `Classical.choice`, and `Quot.sound`, or a subset), with no custom axioms or unfinished-proof placeholders in those dependencies. Ordinary definitions name or package the mathematical objects; their checked bodies are not extra axioms. The theorem signatures state the mathematical hypotheses. The paper's geometric premise is a theorem input, not a Lean axiom declaration.
