@@ -77,6 +77,8 @@
     <p><b>Theorem 1</b> (Determination). <i>Under the stated rules, with the lattice moments specified in §2.3, for each pair of scales $m,\hbar>0$ the axiom determines exactly one law of the readings: the centred Gaussian law with covariance $\hbar(-\Delta_g+m^2)^{-1}$. Its readings, paired with their reflections in a plane, generate, uniquely up to a unitary preserving them, a state space with unitary dynamics, tensor composition, Born probabilities and ideal projection conditioning. The resulting theory satisfies the von Neumann and Wightman axioms.</i></p>
   </div>
 
+  <p><b>Entailment.</b> The reflected law gives the quantum axioms in Table 1 and flat relativistic symmetry. <b>Uniqueness.</b> At fixed scales the reading law and its label-preserving realization are fixed. <b>No-go.</b> The reflection test excludes higher degrees in the positive local polynomial class; degree zero has no separated coupling. The no-go and degree selection need neither entropy nor the lattice moments.</p>
+
   <figure class="fig wide" id="map">
     <div class="fig-body"><svg class="proofmap" viewBox="0 0 960 330" role="img" aria-labelledby="map-title"><title id="map-title">The proof of Theorem 1, from the axiom to the von Neumann and Wightman axioms</title></svg></div>
     <figcaption>The proof of Theorem 1, the paper's Figure 1. Bands are sections; each arrow names the rule or step it uses; the dashed arrow is the converse no-go. Select a box to read its step.</figcaption>
@@ -220,7 +222,7 @@
 
 <section id="s4" class="sec">
   <h2><span class="num">4</span>The axioms</h2>
-  <p>Under the stated rules, the resulting free scalar theory satisfies the von Neumann axioms for states and measurement and the Wightman axioms for the field. The reconstruction follows classical Euclidean-to-Lorentzian methods. Lean checks the Euclidean properties on the paper's original smeared tests; it does not formalise a separately named external Osterwalder–Schrader axiom package.</p>
+  <p>Under the stated rules, the resulting free scalar theory satisfies the von Neumann axioms for states and measurement and the Wightman axioms for the field. Osterwalder–Schrader reconstruct from supplied Euclidean correlations. Here we first determine the reading law and then give the free-field reconstruction directly. Lean checks the Euclidean properties on the paper's original smeared tests; it does not formalise a separately named external Osterwalder–Schrader axiom package.</p>
   <table class="axioms">
     <caption>Table 1. The axioms and where each is established.</caption>
     <thead><tr><th scope="col">von Neumann</th><th scope="col"></th><th scope="col">Wightman</th><th scope="col"></th></tr></thead>
