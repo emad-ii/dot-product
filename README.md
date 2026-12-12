@@ -60,6 +60,10 @@ $$
 
 **Special relativity.** Rotations continue to Lorentz boosts. The continued form $|x|_g^2-t^2$ gives the null cone $|x|_g=|t|$: the invariant speed is $c=1$ in the shared units used here.
 
+**Which degree?** The selected precision is linear in $u=|p|_g^2$ and quadratic in momentum. It is a second-order differential operator. A precision quadratic in $u$, such as $(u+m^2)^2$, is fourth order in space and gives a negative reflected Gram determinant.
+
+**Where do phases enter?** Squared weights make sense over both the reals and the complex numbers. In this reconstruction the measured shift fixes the phase evolution on the complexified space. For independent systems, the complex tensor product identifies multiplication by $i$ in one factor with multiplication by $i$ in the other. The [Renou proposal](https://arxiv.org/abs/2101.10873) and [Chen experiment](https://doi.org/10.1103/PhysRevLett.128.040403) compare this structure with the ordinary real tensor-product model in independent-source networks. A [real-coordinate formulation with a different composition rule](https://doi.org/10.1103/4k13-sdjh) is a separate comparison. These experiments and results are context for the mathematical theorem.
+
 ## What differs from reconstruction?
 
 Osterwalder and Schrader start with a supplied hierarchy of Euclidean correlation functions satisfying their hypotheses and recover the corresponding relativistic field. Here the upstream question is which reading laws can supply that hierarchy. We determine a law at fixed calibration, give its reflection reconstruction directly, and prove separate uniqueness results for Born weights and ideal conditioning. The classic reconstruction is broader in the Euclidean laws it can handle; this paper's selection result is narrower in class and starts earlier. [Osterwalder–Schrader I](https://doi.org/10.1007/BF01645738) · [Osterwalder–Schrader II](https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-42/issue-3/Axioms-for-Euclidean-Greens-functions-II-with-an-Appendix-by/cmp/1103899050.pdf)
