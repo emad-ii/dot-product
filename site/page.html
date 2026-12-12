@@ -65,7 +65,7 @@
 <section id="s1" class="sec">
   <h2><span class="num">1</span>The axiom</h2>
   <p class="axiom"><b>Axiom.</b> <i>Displacements are measured by a single positive dot product $g$.</i></p>
-  <p>Fix a real affine space of dimension $D\ge 2$. The dot product on its translation space determines lengths, orthogonality, reflections and a Laplacian $\Delta_g$. A <i>reading</i> is a number $\Phi(f)=\int f\varphi$: a real scalar field $\varphi$ sampled by a real Schwartz test function $f$. The axiom fixes the geometry, not the readings. A statement about them carries a probability, and the joint distribution of every finite list of readings is the <i>law</i>. Which law does the axiom determine?</p>
+  <p>Fix a real affine space of dimension $D\ge 2$. The dot product on its translation space determines lengths, orthogonality, reflections and a Laplacian $\Delta_g$. A <i>reading</i> is a number $\Phi(f)=\int f\varphi$: a real scalar field $\varphi$ sampled by a real Schwartz test function $f$. The joint distribution of every finite list of readings is the <i>law</i>. The proof starts with the geometry and asks which law satisfies the stated rules.</p>
   <p>The dot product supplies the geometry. These rules state how the proof treats readings and events and compares laws at the two lattice moments. The proof map shows where each rule enters:</p>
   <dl class="rules">
     <div><dt><span class="rule" data-rule="sum">Sum rule</span></dt><dd>Laws are nonnegative, normalized and countably additive on exclusive (orthogonal) events; a sublist has the marginal law.</dd></div>
@@ -174,7 +174,7 @@
     <figure class="fig" id="fig-continuation">
       <div class="fig-body"><svg class="plot" id="cont-svg" viewBox="0 0 720 260" role="img" aria-labelledby="cont-title"><title id="cont-title">The shift along the real axis continues to unitary time along the imaginary axis</title></svg></div>
       <div class="controls"><label class="slider">Direction of $z$ <output id="cont-out">0°</output><input id="cont-angle" type="range" min="0" max="90" step="1" value="0"></label></div>
-      <figcaption>The factor $e^{-z\omega}$ at $|z|$ fixed, as $z$ turns from the real axis (distance $s$, decay) to the imaginary axis (time $t$, a pure phase). Time is not assumed: $t$ is the imaginary part of the continued distance $z=s+it$.</figcaption>
+      <figcaption>The factor $e^{-z\omega}$ at $|z|$ fixed, as $z$ turns from the real axis (distance $s$, decay) to the imaginary axis (time $t$, a pure phase). The imaginary part $t$ of $z=s+it$ labels unitary time evolution on the complexified state space.</figcaption>
     </figure>
     <p>A particle of momentum $p=\hbar k$ has energy $E(p)=\hbar\omega_k$: Einstein's relation $E(p)^2=|p|_g^2+M^2$ is Pythagoras once more, with rest mass $M=\hbar m$, and sums stay in the forward cone. Removing the rest-energy phase and scaling $p=\varepsilon p_0$, $t=\tau/\varepsilon^2$ gives $(E(\varepsilon p_0)-M)/\varepsilon^2\to|p_0|_g^2/2M$: the one-particle evolution converges to the free Schrödinger evolution.</p>
     <figure class="fig" id="fig-energy">

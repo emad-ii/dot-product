@@ -14,7 +14,7 @@ The dot product fixes the geometry. The paper derives the listed quantum axioms 
 4. **The operator.** For a local precision with positive radial polynomial symbol, two opposite pulses rule out every degree above one.
 5. **States.** A state is what a plane knows of its preparation: the state space is a Fock space of identical bosons.
 6. **Evolution and relativity.** The shift continues uniquely to unitary evolution $e^{-itH/\hbar}$ with $H\ge 0$ and a mass gap $\hbar m$; rotations continue to Lorentz boosts.
-7. **Composition, Born rule, update.** The product rule gives the tensor product and the projection update; a doubling argument gives the Born rule.
+7. **Composition, Born rule, update.** Independent products give the tensor product. A doubling argument fixes the Born weights; certainty and preservation of subevent ratios fix the projection update.
 
 For this free massive scalar field, the paper obtains the von Neumann and Wightman statements in Table 1 for each choice of the two positive scales $m$ and $\hbar$.
 
