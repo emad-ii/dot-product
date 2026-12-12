@@ -15,8 +15,8 @@
     }
   },
   "files": {
-    "paper/A_Dot_Product_Is_All_You_Need_Final.pdf": "4c0f64447ff7a5cdcc8eb9e5b4c4afd943176107402a290046117b24cbb1c748",
-    "paper/A_Dot_Product_Is_All_You_Need_Final.tex": "7aaedeb897b7217e98463f3ff38bfb8281aa5c5a6d950612f5799cdadb5bef81",
+    "paper/A_Dot_Product_Is_All_You_Need_Final.pdf": "b7329318ea47df0f548580c3e60351cc30336f15a86f97fc34d20da898387dc6",
+    "paper/A_Dot_Product_Is_All_You_Need_Final.tex": "d01ef0d07f38cd0ac5d97647ccb9976d87280bc7f81a5ffe6e514bacfa9d0769",
     "lean/A_Dot_Product_Is_All_You_Need_Final.lean": "c055eb192d4f43a4cc1dcbaaaacbfdeeed52b9375fede240ba81684f1b449a16"
   }
 }

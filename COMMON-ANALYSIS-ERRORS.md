@@ -13,18 +13,11 @@ and [proof guide](docs/plane-proof-guide.md).
 
 ## 1. What is assumed and what is determined
 
-**“One axiom” means one logical premise in total.** The paper applies the
-axiomatic method with one geometric axiom: a positive dot product. The setting
-is a real affine space of dimension at least two with real scalar readings.
-§1 explicitly applies the sum, product and equal-values rules, and uses maximum
-entropy with the lattice data in §2.3. These are not additional physical
-axioms, but they do work and do not follow from the dot product. Theorem 1
-determines a unique reading law for each fixed pair of positive scales under
-the stated rules and data. It is not a theorem about a bare inner-product space.
+**“One axiom” means one logical premise in total.** The positive dot product is the geometric axiom. Theorem 1 sets out the class and rules for real scalar readings and events. The sum, product and equal-values rules govern those readings and events; the entropy comparison at the two lattice moments determines the finite-lattice precision. These are explicit mathematical conditions, not quantum-field or spacetime postulates. The law is unique at each fixed pair of positive scales. The independent reflection no-go uses the specified polynomial class and no lattice moment or entropy comparison.
 
 **The conditions were added later.** The released Theorem 1 already states the
 rules and lattice conditions. [PR #3](https://github.com/emad-ii/dot-product/pull/3/files)
-changed the public explanation, not the PDF, TeX or Lean. Earlier descriptions
+changed the public explanation without changing the then-current PDF, TeX or Lean. The present wording revision leaves the theorem and Lean unchanged. Earlier descriptions
 can fairly be judged against the actual theorem.
 
 **The numerical constants are predictions.**

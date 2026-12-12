@@ -6,7 +6,7 @@
 
 **Axiom.** *Displacements are measured by a single positive dot product $g$*, in dimension $D \ge 2$.
 
-The dot product is the one geometric axiom. The axiomatic method uses the separately stated sum, product and equal-values rules, and maximum entropy at specified lattice moments. The field result is a free massive scalar. [Common analysis errors](../COMMON-ANALYSIS-ERRORS.md) separates checks on the proof from questions about its scope and prior art.
+The dot product fixes the geometry. The paper derives the listed quantum axioms on the reflected state space and selects a unique free massive scalar reading law at fixed calibration. Copy rotation, lattice entropy, the separate polynomial no-go and the sharp-event uniqueness proofs each have their own stated conditions. The §4 reflection and evolution theorem does not require a Gaussian law. [Common analysis errors](../COMMON-ANALYSIS-ERRORS.md) separates checks on the proof from questions about its scope and prior art.
 
 1. **Pythagoras, read twice.** Squared lengths of orthogonal parts add. With the product and copy-symmetry rules this fixes the Gaussian form; with the sharp-event rules it fixes the Born weights.
 2. **The law.** Two independent copies are unchanged by the rotations that mix them, so $F(u+v)=F(u)F(v)$ and $F(u)=e^{-\hbar u/2}$.
