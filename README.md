@@ -58,7 +58,7 @@ $$
 
 **No-go.** Within the positive local invariant polynomial class, degree one is the only degree compatible with reflection positivity and coupling between separated points. Two opposite pulses produce a negative reflected norm in each higher-degree case.
 
-**Special relativity.** Rotations continue to Lorentz boosts. The continued form $|x|_g^2-t^2$ gives the null cone $|x|_g=|t|$: the invariant speed is $c=1$ in the shared units used here. The result fixes the cone and gives $c=1$ in the shared units.
+**Special relativity.** Rotations continue to Lorentz boosts. The continued form $|x|_g^2-t^2$ gives the null cone $|x|_g=|t|$: the invariant speed is $c=1$ in the shared units used here.
 
 ## What differs from reconstruction?
 
