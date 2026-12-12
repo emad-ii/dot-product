@@ -6,7 +6,7 @@
 
 **Axiom.** *Displacements are measured by a single positive dot product $g$*, in dimension $D \ge 2$.
 
-The dot product is the one geometric axiom. The axiomatic method uses the separately stated sum, product and equal-values rules, and maximum entropy at specified lattice moments. The field result is a free massive scalar. [Common analysis errors](../COMMON-ANALYSIS-ERRORS.md) separates checks on the proof from questions about its scope and prior art.
+The dot product fixes the geometry. The paper derives the listed quantum axioms on the reflected state space and selects a unique free massive scalar reading law at fixed calibration. Copy rotation, lattice entropy, the separate polynomial no-go and the sharp-event uniqueness proofs each have their own stated conditions. The §4 reflection and evolution theorem does not require a Gaussian law. [Common analysis errors](../COMMON-ANALYSIS-ERRORS.md) separates checks on the proof from questions about its scope and prior art.
 
 1. **Pythagoras, read twice.** Squared lengths of orthogonal parts add. With the product and copy-symmetry rules this fixes the Gaussian form; with the sharp-event rules it fixes the Born weights.
 2. **The law.** Two independent copies are unchanged by the rotations that mix them, so $F(u+v)=F(u)F(v)$ and $F(u)=e^{-\hbar u/2}$.
@@ -14,7 +14,7 @@ The dot product is the one geometric axiom. The axiomatic method uses the separa
 4. **The operator.** For a local precision with positive radial polynomial symbol, two opposite pulses rule out every degree above one.
 5. **States.** A state is what a plane knows of its preparation: the state space is a Fock space of identical bosons.
 6. **Evolution and relativity.** The shift continues uniquely to unitary evolution $e^{-itH/\hbar}$ with $H\ge 0$ and a mass gap $\hbar m$; rotations continue to Lorentz boosts.
-7. **Composition, Born rule, update.** The product rule gives the tensor product and the projection update; a doubling argument gives the Born rule.
+7. **Composition, Born rule, update.** Independent products give the tensor product. A doubling argument fixes the Born weights; certainty and preservation of subevent ratios fix the projection update.
 
 For this free massive scalar field, the paper obtains the von Neumann and Wightman statements in Table 1 for each choice of the two positive scales $m$ and $\hbar$.
 
