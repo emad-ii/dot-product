@@ -72,7 +72,7 @@
 \noindent\textbf{Axiom.} \textit{Displacements are measured by a single positive dot product $g$.}
 
 \medskip
-Fix a real affine space of dimension $D \ge 2$. The dot product on its translation space determines lengths, orthogonality, reflections and a Laplacian $\Delta_g$. A \textit{reading} is a number $\Phi(f) = \int f\varphi$, a real scalar field $\varphi$ sampled by a real Schwartz test function $f$. The axiom fixes the geometry, not the readings: a statement about them carries a probability, and the joint distribution of every finite list of readings is the \textit{law}. Which law does the axiom determine?
+Fix a real affine space of dimension $D \ge 2$. The dot product on its translation space determines lengths, orthogonality, reflections and a Laplacian $\Delta_g$. A \textit{reading} is a number $\Phi(f) = \int f\varphi$, a real scalar field $\varphi$ sampled by a real Schwartz test function $f$. The axiom fixes the geometry. Each statement about readings carries a probability, and the joint distribution of every finite list of readings is the \textit{law}. Which law does the axiom determine?
 
 The proof uses the following rules for readings and events. Figure~1 shows which conclusions use each rule; the two lattice moments set the calibration.
 
@@ -99,7 +99,7 @@ The proof uses the following rules for readings and events. Figure~1 shows which
 \smallskip
 \noindent\textbf{Entailment.} The quantum axioms and flat relativistic symmetry follow from the reflected law.
 \textbf{Uniqueness.} At fixed scales the law and its label-preserving realization are fixed.
-\textbf{No-go.} In the positive local polynomial class, reflection positivity excludes all higher degrees; the constant precision has no separated coupling. This test selects the degree-one family without entropy or lattice moments. The moments give an independent calibration. The audited Lean proofs use only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+\textbf{No-go.} In the positive local polynomial class, the constant precision couples coincident points only and every higher degree fails reflection positivity. Degree one is the unique surviving family with separated coupling. The lattice moments give an independent calibration. The audited Lean proofs use only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
 
 \begin{figure}[!h]
 \vspace{-0.2em}
@@ -363,7 +363,7 @@ Projection update & \S3.6 & Cyclic vacuum & \S3.3 \\
 \vspace{-0.25em}
 \end{table}
 
-The law determined here is free. More generally, reflection and shift invariance and conditional independence given the plane give (4) and the state space. Continuous shifts on smeared readings give the evolution; independent products give composition. On a separable infinite-dimensional state space the stated projection-event rules fix the Born weights. The ideal update is fixed by certainty and preservation of subevent ratios. Neither uniqueness proof uses a Gaussian field law.
+The law determined here is free. More generally, reflection and shift invariance and conditional independence given the plane give (4) and the state space. Continuous shifts on smeared readings give the evolution; independent products give composition. On a separable infinite-dimensional state space the stated projection-event rules fix the Born weights. The ideal update is fixed by certainty and preservation of subevent ratios. These two uniqueness proofs depend on the state space and the event rules.
 
 \section{One equation}
 
